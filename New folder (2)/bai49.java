@@ -1,0 +1,2 @@
+public class bai49 {
+}
